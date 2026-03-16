@@ -1,5 +1,5 @@
 """
-6G OMNI-SIM: MASSIVE MIMO-OFDM LTV-AI RESEARCH FRAMEWORK
+
 -------------------------------------------------------
  
 Multi-modal Input (Text/Audio/Video), Convolutional FEC, Interleaving, 
